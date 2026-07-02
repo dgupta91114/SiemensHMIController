@@ -1,0 +1,39 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+bin/
+obj/
+.dotnet-home/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build and publish outputs
+Debug/
+Release/
+publish/
+*.nupkg
+
+# Test output
+TestResults/
+coverage/
+*.trx
+
+# Generated logs
+*.log
+
+# TestStand generated reports
+*_Report*.xml
+*_Report*.xml.html
+!HMI_Sequence_Report*.xml
+!HMI_Sequence_Report*.xml.html
+
+# Keep sequence files and source-controlled demo docs
+!*.seq
+!README.md
+!TestStandSteps.md
+
+# OS files
+Thumbs.db
+Desktop.ini
